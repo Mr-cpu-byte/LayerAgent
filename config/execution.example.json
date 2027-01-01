@@ -1,0 +1,8 @@
+{
+  "mode": "auto",
+  "ram_limit_gb": 8,
+  "loaded_layers": 2,
+  "prefetch_layers": 2,
+  "layers_per_group": 1,
+  "auto_optimize": true
+}
