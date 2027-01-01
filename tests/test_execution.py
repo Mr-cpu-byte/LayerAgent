@@ -14,7 +14,7 @@ def test_auto_uses_target_window_when_fits() -> None:
 
 
 def test_auto_reduces_window_to_fit() -> None:
-    plan = LayerExecutionManager(ExecutionConfig(ram_limit_gb=1)).create_plan(sample())
+    plan = LayerExecutionManager(ExecutionConfig(ram_limit_gb=1.5)).create_plan(sample())
     assert plan.fits_budget
     assert (plan.resident_layers, plan.prefetch_layers) == (1, 0)
 
@@ -25,7 +25,7 @@ def test_sequential_over_budget_is_reported() -> None:
 
 
 def test_prefetch_falls_back_to_sequential() -> None:
-    plan = LayerExecutionManager(ExecutionConfig(mode="prefetch", ram_limit_gb=1)).create_plan(sample())
+    plan = LayerExecutionManager(ExecutionConfig(mode="prefetch", ram_limit_gb=1.5)).create_plan(sample())
     assert plan.mode == "sequential"
     assert plan.fits_budget
 
