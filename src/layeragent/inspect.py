@@ -108,7 +108,7 @@ class LocalModelInspector:
         warnings: list[str] = []
         supported = model_type.lower() in SUPPORTED_MODEL_TYPES
         if not supported:
-            warnings.append(f"architecture '{model_type}' is metadata-only and not in the tested allowlist")
+            warnings.append(f"architecture '{model_type}' is metadata-only and not in the metadata allowlist")
         if not weight_paths:
             warnings.append("no local .safetensors or .bin weight files found")
         if not quant_method:
