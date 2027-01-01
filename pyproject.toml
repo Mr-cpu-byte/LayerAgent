@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "layeragent"
-version = "0.1.0"
-description = "Local-first single-agent runtime with memory-aware model-layer planning"
+version = "0.2.0"
+description = "Local-first single-agent runtime with offline model metadata inspection and memory-aware layer planning"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
